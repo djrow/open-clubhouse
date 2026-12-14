@@ -34,7 +34,7 @@
 param(
   [string]$UpstreamRemote = 'upstream',
   [string]$UpstreamBranch = 'main',
-  [string]$DefaultBranch = 'main',
+  [string]$DefaultBranch = 'trunk',
   [string]$Message = '',
   [switch]$ForceShip,
   [switch]$ForceBump,
