@@ -49,7 +49,7 @@ authAdminRouter.get('/users', requireAdmin, async (c) => {
         u.name,
         u.email,
         u.bio,
-        u.walkup_song,
+        COALESCE(u.walkup_song, '') as walkup_song,
         CASE
           WHEN u.avatar_url LIKE 'data:%' THEN '/api/users/' || u.id || '/avatar?v=' || length(u.avatar_url)
           ELSE COALESCE(u.avatar_url, '')
@@ -83,6 +83,7 @@ authAdminRouter.get('/users', requireAdmin, async (c) => {
   }
 });
 
+// POST /api/auth/users — Admin-only create user account (supports optional email for offline members, waiver & walkup song)
 authAdminRouter.post('/users', requireAdmin, async (c) => {
   try {
     const body = await c.req.json().catch(() => ({}));
@@ -209,6 +210,7 @@ authAdminRouter.post('/users', requireAdmin, async (c) => {
   }
 });
 
+// PUT /api/auth/users/:id/walkup-song — Admin-only set/update/clear a user's walkup song
 authAdminRouter.put('/users/:id/walkup-song', requireAdmin, async (c) => {
   const targetId = parseInt(c.req.param('id'), 10);
   if (!targetId || isNaN(targetId) || targetId <= 0) {

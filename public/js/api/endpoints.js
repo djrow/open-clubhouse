@@ -385,6 +385,10 @@
     return this.request('PUT', '/api/auth/users/' + encodeURIComponent(userId) + '/role', { role: role });
   };
 
+  API.createAdminUser = function (payload) {
+    return this.createUser(payload);
+  };
+
   API.updateUserBadges = function (userId, badges) {
     return this.request('PUT', '/api/auth/users/' + encodeURIComponent(userId) + '/badges', badges);
   };

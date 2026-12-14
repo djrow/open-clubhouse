@@ -20,17 +20,17 @@ Summary: 177 mounted routes | 36 DB tables | 70 exported modules | 13 HTML pages
 - `GET /api/version` [public/token] `:212`
 
 ### `src/app/routes/auth/admin.js`
-- `GET /api/auth/admin/setup-health` [requireAdmin] `:467`
-- `GET /api/auth/banned-emails` [requireAdmin] `:427`
-- `POST /api/auth/banned-emails` [requireAdmin] `:432`
-- `DELETE /api/auth/banned-emails/:id` [requireAdmin] `:458`
+- `GET /api/auth/admin/setup-health` [requireAdmin] `:469`
+- `GET /api/auth/banned-emails` [requireAdmin] `:429`
+- `POST /api/auth/banned-emails` [requireAdmin] `:434`
+- `DELETE /api/auth/banned-emails/:id` [requireAdmin] `:460`
 - `GET /api/auth/users` [requireAdmin] `:44`
-- `POST /api/auth/users` [requireAdmin] `:86`
-- `DELETE /api/auth/users/:id` [requireAdmin] `:371`
-- `PUT /api/auth/users/:id/badges` [requireAdmin] `:316`
-- `PUT /api/auth/users/:id/moderator` [requireAdmin] `:282`
-- `PUT /api/auth/users/:id/role` [requireAdmin] `:242`
-- `PUT /api/auth/users/:id/walkup-song` [requireAdmin] `:212`
+- `POST /api/auth/users` [requireAdmin] `:87`
+- `DELETE /api/auth/users/:id` [requireAdmin] `:373`
+- `PUT /api/auth/users/:id/badges` [requireAdmin] `:318`
+- `PUT /api/auth/users/:id/moderator` [requireAdmin] `:284`
+- `PUT /api/auth/users/:id/role` [requireAdmin] `:244`
+- `PUT /api/auth/users/:id/walkup-song` [requireAdmin] `:214`
 
 ### `src/app/routes/auth/export-erasure.js`
 - `POST /api/auth/erasure/confirm` [public/token] `:463`
@@ -376,7 +376,7 @@ Summary: 177 mounted routes | 36 DB tables | 70 exported modules | 13 HTML pages
 - `public/js/admin/events-tasks.js`: API._adminUi, root.API
 - `public/js/admin/users-moderation.js`: API._adminUi, root.API
 - `public/js/api.js`: API.CLIENT_VERSION, API.DIAGNOSTIC_STORAGE_KEY, API.MAX_DIAGNOSTIC_ENTRIES, API._diagnosticBuffer, API._loadDiagnosticBuffer, API._persistDiagnosticBuffer, API._publicConfigPromise, API._sanitizeDiagnosticEntry, API._sanitizeDiagnosticRoute, API._statusToErrorCode, API.checkForUpdates, API.checkResponseVersion, API.clearClubhouseIndexedDb, API.clearDataCaches, API.clearDiagnostics, API.currentUser, API.formatDiagnosticsText, API.getCachedUser, API.getDiagnostics, API.getMe, API.getPublicConfig, API.initAppUpdater, API.isFeatureEnabled, API.logout, API.publicConfig, API.recordDiagnostic, API.regenerateCalendarToken, API.request, API.setCachedUser, API.setUpdateAvailableUi, API.triggerAppUpdate, root.API, window.API, window.deferredPwaPrompt
-- `public/js/api/endpoints.js`: API.addDuty, API.approveMedia, API.banEmail, API.callRainout, API.clearBpOrder, API.clearSuppression, API.confirmVisitorErasure, API.createEvent, API.createPost, API.createUser, API.currentUser, API.deleteAvatar, API.deleteBpSignup, API.deleteComment, API.deleteDuty, API.deleteEvent, API.deleteMedia, API.deleteMyAccount, API.deletePost, API.deleteUser, API.exportMyData, API.formatDate, API.formatDateTime, API.getActiveSessions, API.getAttendeeCandidates, API.getBannedEmails, API.getBpOrder, API.getConsent, API.getDefaultDuties, API.getEvent, API.getEventInvite, API.getEvents, API.getMedia, API.getNextSundayNoonPacificIso, API.getPosts, API.getQuarantinedWaivers, API.getSettings, API.getSuppressions, API.getUsers, API.getWaiverStatus, API.getWalkupMusicPreview, API.isoToPacificLocalInput, API.localToPacificIso, API.logoutOtherDevices, API.muteUserModeration, API.postBpSignup, API.postComment, API.postRsvp, API.purgeQuarantinedWaivers, API.removeAttendee, API.reopenEvent, API.requestRsvpEditLink, API.requestVisitorErasure, API.rotateEventInvite, API.saveDefaultDuties, API.searchWalkupMusic, API.searchWalkupYoutube, API.sendLoginCode, API.sendRainoutEmail, API.sendReminders, API.setClubhouseOptIn, API.signWaiver, API.submitMedia, API.testAppscript, API.toggleEventInvite, API.unbanEmail, API.updateAttendeeWaiverStatus, API.updateBpSignup, API.updateConsent, API.updateDuty, API.updateEvent, API.updateMedia, API.updateProfile, API.updateSettings, API.updateUserBadges, API.updateUserModerator, API.updateUserRole, API.updateUserWaiverStatus, API.updateUserWalkupSong, API.uploadAvatar, API.verifyLoginCode, root.API
+- `public/js/api/endpoints.js`: API.addDuty, API.approveMedia, API.banEmail, API.callRainout, API.clearBpOrder, API.clearSuppression, API.confirmVisitorErasure, API.createAdminUser, API.createEvent, API.createPost, API.createUser, API.currentUser, API.deleteAvatar, API.deleteBpSignup, API.deleteComment, API.deleteDuty, API.deleteEvent, API.deleteMedia, API.deleteMyAccount, API.deletePost, API.deleteUser, API.exportMyData, API.formatDate, API.formatDateTime, API.getActiveSessions, API.getAttendeeCandidates, API.getBannedEmails, API.getBpOrder, API.getConsent, API.getDefaultDuties, API.getEvent, API.getEventInvite, API.getEvents, API.getMedia, API.getNextSundayNoonPacificIso, API.getPosts, API.getQuarantinedWaivers, API.getSettings, API.getSuppressions, API.getUsers, API.getWaiverStatus, API.getWalkupMusicPreview, API.isoToPacificLocalInput, API.localToPacificIso, API.logoutOtherDevices, API.muteUserModeration, API.postBpSignup, API.postComment, API.postRsvp, API.purgeQuarantinedWaivers, API.removeAttendee, API.reopenEvent, API.requestRsvpEditLink, API.requestVisitorErasure, API.rotateEventInvite, API.saveDefaultDuties, API.searchWalkupMusic, API.searchWalkupYoutube, API.sendLoginCode, API.sendRainoutEmail, API.sendReminders, API.setClubhouseOptIn, API.signWaiver, API.submitMedia, API.testAppscript, API.toggleEventInvite, API.unbanEmail, API.updateAttendeeWaiverStatus, API.updateBpSignup, API.updateConsent, API.updateDuty, API.updateEvent, API.updateMedia, API.updateProfile, API.updateSettings, API.updateUserBadges, API.updateUserModerator, API.updateUserRole, API.updateUserWaiverStatus, API.updateUserWalkupSong, API.uploadAvatar, API.verifyLoginCode, root.API
 - `public/js/api/i18n.js`: API.EN_DICT, API.KNOWN_PHRASE_KEYS, API.SUPPORTED_LANGUAGES, API.applyTranslations, API.getInterpolationContext, API.getLang, API.getLangMeta, API.i18nCache, API.initI18n, API.loadCustomDict, API.loadLangDict, API.loadSurfaceDict, API.setLang, API.t, API.translateEventTitle, API.translatePhrase, root.API
 - `public/js/api/media-calendar.js`: API.abbreviateDisplayNames, API.downloadEventsIcs, API.escapeHtml, API.formatDisplayName, API.formatDisplayNameList, API.getGoogleCalendarUrl, API.getGoogleDriveEmbedUrl, API.getGoogleDriveId, API.getYouTubeEmbedUrl, API.getYouTubeId, API.getYouTubeStartSeconds, API.icon, API.isMemberRole, API.mountYouTubeClipPlayer, API.parseMediaType, API.renderSubscribePanel, API.safeAvatarUrl, API.safeUrl, root.API
 - `public/js/api/theme-banner.js`: API.BANNER_SLIDESHOW_KEY, API.COLOR_THEMES, API._dispatchThemeChange, API.applyColorTheme, API.applyTheme, API.getBannerSlideshowEnabled, API.getColorTheme, API.getEffectiveTheme, API.getTheme, API.getThemeMode, API.initFooterThemePicker, API.initHeroBannerSlideshow, API.initTheme, API.populateThemePicker, API.renderFooter, API.setBannerSlideshowEnabled, API.setColorTheme, API.setThemeMode, API.toggleTheme, API.updateFooterThemeUi, API.updateThemeColorMeta, API.updateThemePickersUi, root.API

@@ -313,6 +313,7 @@ interface PBFApiFacade {
   getAttendeeCandidates(): Promise<any>;
   getUsers(): Promise<any>;
   createUser(payload: Record<string, any>): Promise<any>;
+  createAdminUser(payload: Record<string, any>): Promise<any>;
   updateUserWalkupSong(userId: number | string, walkupSong: string): Promise<any>;
   searchWalkupMusic(query: string): Promise<any>;
   getWalkupMusicPreview(params: { deezerId?: string; q?: string }): Promise<any>;
