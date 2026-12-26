@@ -1,6 +1,20 @@
 # Open Clubhouse
 
-Zero-build, zero-framework, OWASP ASVS Level 2 community hub for local groups, clubs, and pickup sports.
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Cloudflare Pages + D1](https://img.shields.io/badge/Cloudflare-Pages%20%2B%20D1%20Free%20Tier-F38020?logo=cloudflare&logoColor=white)](#cloudflare-free-tier-deploy-guide)
+[![Stack: Zero-Build ES6 + Hono](https://img.shields.io/badge/Stack-Zero--Build%20ES6%20%2B%20Hono-2ea44f)](#what-it-includes)
+[![Security: OWASP ASVS L2](https://img.shields.io/badge/Security-OWASP%20ASVS%20L2-0A66C2)](docs/SECURITY_WHITEPAPER.md)
+
+**Self-hosted Discord + Meetup alternative for local groups, clubs, and pickup sports** — zero-build, zero-framework, zero-VPS on Cloudflare's Free Tier (or Node.js / Docker).
+
+## Why Open Clubhouse?
+
+| Capability | Open Clubhouse | Discord + Meetup | Docker Discord Clones |
+| :--- | :--- | :--- | :--- |
+| **Hosting & Cost** | Cloudflare Pages + D1 Free Tier (no VPS) or Docker | SaaS lock-in / paid tiers | Requires paid VPS + Docker |
+| **Chat & Voice** | E2EE chat + WebRTC voice rooms | Non-E2EE SaaS | Chat / voice / screen-share |
+| **Club Operations** | Events, RSVPs, waitlists, volunteer duties, ESIGN waivers, photo gallery | Split across 3+ apps | None |
+| **License & Ownership** | Apache-2.0, self-owned data, two-tier GDPR erasure | Closed SaaS | Mostly AGPL / GPL |
 
 ## What It Includes
 - **Events, RSVPs & Waitlists:** Calendar views, automatic waitlist promotion, ICS calendar feeds, and hourly reminders.
@@ -85,6 +99,17 @@ No `.env` file is required to boot locally: it starts **Open Clubhouse** with lo
     DEFAULT_LOCATION: 'Community Center Room B'
   };
   ```
+
+---
+
+## Documentation & Architecture
+
+Engineered for **local clubs, pickup leagues, and neighborhood groups (~20–300 members, ~5–15 concurrent active users)** on Cloudflare's Free Tier.
+
+- [SELF_HOST.md](SELF_HOST.md) — Node.js + SQLite and Docker deployment guide
+- [HANDBOOK.md](HANDBOOK.md) — Organizer & member operations handbook
+- [docs/SECURITY_WHITEPAPER.md](docs/SECURITY_WHITEPAPER.md) & [docs/THREAT_MODEL.md](docs/THREAT_MODEL.md) — OWASP ASVS L2 & E2EE security model
+- [docs/SCALING_ROADMAP.md](docs/SCALING_ROADMAP.md) — Known load limits and scaling roadmap
 
 ---
 

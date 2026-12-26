@@ -63,3 +63,4 @@ Default five-role label mapping (`needs-triage`, `needs-info`, `ready-for-agent`
 
 ### Domain docs
 Single-context layout (`GLOSSARY.md` and `docs/adr/`). See `docs/agents/domain.md`.
+- **Scaling & load limits:** See `docs/SCALING_ROADMAP.md` before modifying chat polling, WebRTC voice, D1 write paths, or media storage.
